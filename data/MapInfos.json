@@ -2,10 +2,10 @@
 null,
 {"id":1,"expanded":true,"name":"MAP001","order":1,"parentId":0,"scrollX":1047.4285714285713,"scrollY":586.2857142857142,"quick":false},
 {"id":2,"expanded":true,"name":"MAP002","order":2,"parentId":1,"scrollX":1047.4285714285713,"scrollY":586.2857142857142,"quick":false},
-{"id":3,"expanded":true,"name":"Stone Cave","order":3,"parentId":1,"scrollX":1047.4285714285713,"scrollY":780,"quick":false},
-{"id":4,"expanded":true,"name":"Stone CaveR","order":4,"parentId":0,"scrollX":1047.4285714285713,"scrollY":881.1428571428571,"quick":false},
-{"id":5,"expanded":true,"name":"Mine","order":5,"parentId":4,"scrollX":1047.4285714285713,"scrollY":879.4285714285713,"quick":false},
+{"id":3,"expanded":true,"name":"Stone Cave","order":3,"parentId":1,"scrollX":1047.4285714285713,"scrollY":711.4285714285714,"quick":false},
+{"id":4,"expanded":true,"name":"Stone CaveR","order":4,"parentId":0,"scrollX":1047.4285714285713,"scrollY":1224,"quick":false},
+{"id":5,"expanded":true,"name":"Mine","order":5,"parentId":4,"scrollX":1047.4285714285713,"scrollY":1085.142857142857,"quick":false},
 {"id":6,"expanded":false,"name":"Water","order":6,"parentId":4,"scrollX":1047.4285714285713,"scrollY":661.7142857142857,"quick":false},
 {"id":7,"expanded":false,"name":"Weapon & Armor Shop","order":7,"parentId":4,"scrollX":1047.4285714285713,"scrollY":586.2857142857142,"quick":false},
-{"id":8,"expanded":false,"name":"Castle 2F","order":8,"parentId":4,"scrollX":1061.142857142857,"scrollY":654.8571428571428,"quick":false}
+{"id":8,"expanded":false,"name":"Castle 2F","order":8,"parentId":4,"scrollX":1047.4285714285713,"scrollY":654.8571428571428,"quick":false}
 ]
